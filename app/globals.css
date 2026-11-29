@@ -1,6 +1,7 @@
 @import "tailwindcss";
 @import "./showroom.css";
 @import "./video-tour.css";
+@import "./story.css";
 
 @theme inline {
   --color-background: #0b0c33;
