@@ -1,5 +1,5 @@
-import { VideoTour } from "@/components/video-tour"
+import { Story } from "@/components/story"
 
 export default function HomePage() {
-  return <VideoTour />
+  return <Story />
 }
