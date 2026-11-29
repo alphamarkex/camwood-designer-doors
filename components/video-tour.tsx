@@ -6,10 +6,10 @@ import { contactDetails, doors } from '@/data/doors'
 import { ContactStop, ReducedTour, SiteHeader, WhatsappButton } from './showroom-tour'
 
 const VIDEO_SRC = '/showroom-tour.mp4'
-const FALLBACK_DURATION = 36.18
+const FALLBACK_DURATION = 35.29
 // Second of the walkthrough video at which each scene starts.
-const SCENES = [0, 3.4, 8.6, 21.2, 25.8, 31.4]
-const POP_START = 8.6
+const SCENES = [0, 3.3, 7.7, 20.3, 24.9, 30.5]
+const POP_START = 7.7
 const POP_STEP = 3.15
 const POP_COUNT = doors.length
 
