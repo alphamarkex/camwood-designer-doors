@@ -57,7 +57,8 @@
 <div class="hero-copy" id="heroCopy"><p class="eyebrow">Khusi Designer Doors &amp; Windows</p><h1>Step into the world of <em>designer doors.</em></h1><p>A premium range of doors and windows that blend design, durability and modern living. Your Camwood showroom journey starts here.</p><a class="primary" href="#journey">Enter Showroom&nbsp; →</a><a class="watch" href="collections.html"><i class="play">▶</i> Explore collections</a><div class="hero-features"><span><b>◇</b> Premium design</span><span><b>▱</b> Durable &amp; reliable</span><span><b>✧</b> Custom solutions</span></div></div>
 <div class="door-leaf" id="doorLeaf"><span class="door-handle"></span></div>
 <div class="scene-info" id="sceneInfo"><div class="kicker" id="kicker">01 / The entrance</div><h2 id="sceneTitle">Welcome to <span style="color:var(--cyan)">Camwood.</span></h2><p id="sceneText">Step inside a world of thoughtful design, beautiful materials and doors made to become part of your home.</p></div>
-<a class="primary scene-cta" id="sceneCta" href="contact.html">Enquire Now&nbsp; →</a>\n<div class="detail" id="detail"><small id="detailKicker">Featured collection</small><h3 id="detailTitle">Membrane doors</h3><p id="detailText">Smooth, refined surfaces and versatile designs for contemporary spaces.</p></div>
+<a class="primary scene-cta" id="sceneCta" href="contact.html">Enquire Now&nbsp; →</a>
+<div class="detail" id="detail"><small id="detailKicker">Featured collection</small><h3 id="detailTitle">Membrane doors</h3><p id="detailText">Smooth, refined surfaces and versatile designs for contemporary spaces.</p></div>
 <div class="chapter"><strong id="chapterNumber">01</strong><span id="chapterName">The exterior</span></div>
 <div class="motion-tag" id="motionTag"><b>CAMERA</b><span id="motionName">Dolly in</span></div>
 <div class="scroll-hint" id="scrollHint">Scroll to explore</div>
@@ -141,7 +142,8 @@ $("doorLeaf").style.opacity=idx===2?1-doorProgress*.18:0;
 $("doorLeaf").style.transform="perspective(1200px) rotateY("+(-82+doorProgress*78)+"deg)";
 $("doorLeaf").style.filter="brightness("+(1-doorProgress*.12)+")";
 const detailOn=idx>=6&&idx<=13;
-$("detail").style.opacity=detailOn?infoOpacity*.98:0;\n$("sceneCta").style.opacity=idx===14?1:0; $("sceneCta").style.transform=idx===14?"translateY(0)":"translateY(14px)";
+$("detail").style.opacity=detailOn?infoOpacity*.98:0;
+$("sceneCta").style.opacity=idx===14?1:0; $("sceneCta").style.transform=idx===14?"translateY(0)":"translateY(14px)";
 $("detail").style.transform="translate3d(0,"+(22*(1-infoOpacity))+"px,0)";
 $("detailKicker").textContent=chapter.kicker;
 $("detailTitle").textContent=chapter.name;
