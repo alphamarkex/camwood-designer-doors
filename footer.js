@@ -8,7 +8,7 @@
     '<div class="ftop"><div class="fl"><h2>Built with craft. <em>Hung for life.</em></h2>'+
       '<div class="cats" id="footCats" hidden></div>'+
       '<a class="btn" href="contact.html">Contact Camwood →</a></div>'+
-      '<div class="mark"><img src="assets/camwood-logo.png" alt="Camwood – Khushi Designer Doors &amp; Windows" loading="lazy"></div></div>'+
+      '<div class="mark"><img src="assets/camwood-logo.png" alt="Camwood" loading="lazy"><span class="brand-tagline">Designer Doors, Windows &amp; Frames</span></div></div>'+
     '<div class="fcols">'+
       '<div><h4>Explore</h4><a href="index.html">Home</a><a href="about.html">About Camwood</a><a href="collections.html">Collections</a><a href="contact.html">Contact &amp; Enquiries</a></div>'+
       '<div><h4>Contact</h4><a href="tel:9580466287">+91 95804 66287</a><a href="tel:9555375633">Office: 95553 75633</a><a href="tel:05424068679">0542-4068679</a><a href="mailto:camwoodshowroom@gmail.com">camwoodshowroom@gmail.com</a><a href="https://www.instagram.com/Camwood2017/" target="_blank" rel="noopener">Instagram @Camwood2017 ↗</a></div>'+
