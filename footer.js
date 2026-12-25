@@ -11,7 +11,7 @@
       '<div class="mark"><img src="assets/camwood-logo.png" alt="Camwood" loading="lazy"><span class="brand-tagline">Designer Doors, Windows &amp; Frames</span></div></div>'+
     '<div class="fcols">'+
       '<div><h4>Explore</h4><a href="index.html">Home</a><a href="about.html">About Camwood</a><a href="collections.html">Collections</a><a href="contact.html">Contact &amp; Enquiries</a></div>'+
-      '<div><h4>Contact</h4><a href="tel:9580466287">+91 95804 66287</a><a href="tel:9555375633">Office: 95553 75633</a><a href="tel:05424068679">0542-4068679</a><a href="mailto:camwoodshowroom@gmail.com">camwoodshowroom@gmail.com</a><a href="https://www.instagram.com/Camwood2017/" target="_blank" rel="noopener">Instagram @Camwood2017 ↗</a></div>'+
+      '<div><h4>Contact</h4><a href="tel:9580466287">+91 95804 66287</a><a href="tel:9555375633">Office: 95553 75633</a><a href="tel:05424068679">0542-4068679</a><p>Hours: Monday – Saturday, 10:00 AM – 9:00 PM</p><a href="mailto:camwoodshowroom@gmail.com">camwoodshowroom@gmail.com</a><a href="https://www.instagram.com/Camwood2017/" target="_blank" rel="noopener">Instagram @Camwood2017 ↗</a></div>'+
       '<div><h4>Showroom</h4><p>S.14/81-A-4-1-B, Maldahiya, Ground Floor, opposite Singh Medical &amp; Research Centre, Varanasi, Uttar Pradesh – 221002</p><a href="https://www.google.com/maps/search/?api=1&query=S.14%2F81-A-4-1-B%2C+Maldahiya%2C+Varanasi+221002" target="_blank" rel="noopener">Get directions ↗</a></div>'+
     '</div>'+
     '<div class="fmeta"><span>© '+year+' Khushi Designer Doors &amp; Windows</span><a href="#top" id="footTop">Back to top ↑</a></div>'+
